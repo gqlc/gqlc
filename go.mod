@@ -3,7 +3,7 @@ module github.com/gqlc/gqlc
 require (
 	github.com/golang/mock v1.4.0
 	github.com/golang/protobuf v1.3.5
-	github.com/gorilla/websocket v1.4.2 // indirect
+	github.com/gorilla/websocket v1.5.3 // indirect
 	github.com/gqlc/compiler v0.6.0
 	github.com/gqlc/graphql v0.4.1
 	github.com/spf13/afero v1.2.2
